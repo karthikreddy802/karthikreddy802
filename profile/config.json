@@ -1,0 +1,78 @@
+{
+  "username": "karthikreddy802",
+  "headerName": "KARTHIK",
+  "role": "AI and full stack developer building financial audit software",
+  "location": "Guntur, India",
+  "photo": "profile/photo.jpg",
+  "photoCrop": { "x": 0, "y": 0, "size": 1 },
+  "about": [
+    { "message": "Building Verinum, an AI financial audit workspace", "date": "today" },
+    { "message": "Learning neural networks, from perceptrons to backpropagation", "date": "this month" },
+    { "message": "Shipped Student Task & Portfolio Repository, with a local AI writer", "date": "May 2026" },
+    { "message": "Started out as a full stack development intern", "date": "Nov 2024" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "Django", "icon": "django" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "Neo4j", "icon": "neo4j" },
+    { "name": "Ollama", "icon": "ollama" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "AWS", "icon": "cloud" },
+    { "name": "Jenkins", "icon": "jenkins" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitLab", "icon": "gitlab" }
+  ],
+  "projects": [
+    {
+      "name": "placement-management-system",
+      "url": "https://github.com/karthikreddy802/placement-management-system",
+      "description": "College placement platform where students apply for jobs and coordinators track every stage.",
+      "language": "Python",
+      "tags": ["Django REST", "React", "MySQL"]
+    },
+    {
+      "name": "Student-Task-Portfolio-Repository",
+      "url": "https://github.com/karthikreddy802/Student-Task-Portfolio-Repository",
+      "description": "Academic task tracker where a local AI model helps students write their portfolios.",
+      "language": "JavaScript",
+      "tags": ["Django REST", "React", "Ollama"]
+    },
+    {
+      "name": "online-exam-platform",
+      "url": "https://github.com/karthikreddy802/online-exam-platform",
+      "description": "Online exams with secure login, timed papers and automatic evaluation.",
+      "language": "HTML",
+      "tags": ["Django", "JavaScript"]
+    },
+    {
+      "name": "SSSIT-Website",
+      "url": "https://github.com/karthikreddy802/SSSIT-Website",
+      "description": "Website for the SSSIT Computer Education institute, with a React front end and a Django backend.",
+      "language": "JavaScript",
+      "tags": ["React", "Django"]
+    }
+  ],
+  "links": [
+    { "name": "Portfolio", "icon": "globe", "url": "https://my-portfoliodev-ten.vercel.app" },
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/karthikreddy802" },
+    { "name": "LinkedIn", "icon": "briefcase", "url": "https://www.linkedin.com/in/venkata-naga-karthik-reddy-bodapati-051220234/" },
+    { "name": "Email", "icon": "mail", "url": "mailto:karthikreddybodapati@gmail.com" }
+  ],
+  "colours": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
