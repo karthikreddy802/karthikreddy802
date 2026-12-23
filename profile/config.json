@@ -67,12 +67,12 @@
   ],
   "colours": {
     "light": {
-      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "secondary": "#7A5E5A",
-      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+      "card": "#F0F5FC", "border": "#CDDCF0", "text": "#0A1424", "secondary": "#546983",
+      "squares": ["#DEE8F4", "#BCD5F9", "#78AAF3", "#145FE1", "#0B3790"]
     },
     "dark": {
-      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "secondary": "#A98F8B",
-      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+      "card": "#0A0F17", "border": "#1A283B", "text": "#EFF5FC", "secondary": "#8A9EB9",
+      "squares": ["#101C2D", "#0D2F63", "#124A9C", "#1C6CEB", "#5AA5FF"]
     }
   }
 }
