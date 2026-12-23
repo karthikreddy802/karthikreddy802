@@ -9,11 +9,11 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stack-light.svg"><img src="./profile/cards/stack-light.svg" width="100%" alt="Stack: Python, JavaScript, React, Tailwind CSS, Django, FastAPI, PostgreSQL, MySQL, Supabase, Neo4j, Ollama, Docker, AWS, Jenkins, Git, GitLab."></picture>
 </p>
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 280 commits, 1 prs, 0 issues, 0 stars, 9 repos."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 283 commits, 1 prs, 0 issues, 0 stars, 9 repos."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Languages: JavaScript 45%, Python 43%, CSS 7%, HTML 4%."></picture>
 </p>
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="Contributions, past year: 290 (21 Dec 2025 - 22 Dec 2026). Current streak: 1 day (22 Dec 2026). Longest streak: 9 days (20 Mar - 28 Mar 2026)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="Contributions, past year: 293 (21 Dec 2025 - 23 Dec 2026). Current streak: 2 days (22 Dec - 23 Dec 2026). Longest streak: 9 days (20 Mar - 28 Mar 2026)."></picture>
 </p>
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/projects-light.svg"><img src="./profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
