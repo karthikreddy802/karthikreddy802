@@ -13,7 +13,7 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Languages: JavaScript 45%, Python 43%, CSS 7%, HTML 4%."></picture>
 </p>
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="Contributions, past year: 293 (21 Dec 2025 - 25 Dec 2026). Current streak: 0 days (No active days). Longest streak: 9 days (20 Mar - 28 Mar 2026)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="Contributions, past year: 293 (21 Dec 2025 - 26 Dec 2026). Current streak: 0 days (No active days). Longest streak: 9 days (20 Mar - 28 Mar 2026)."></picture>
 </p>
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/projects-light.svg"><img src="./profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
